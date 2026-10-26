@@ -1,0 +1,28 @@
+{
+  "connectionContractsPassed": true,
+  "allSelectedPhysicalRefs": 338,
+  "ICSymbolUnits": 45,
+  "ICPhysicalRefs": 44,
+  "resistors": 142,
+  "capacitors": 142,
+  "connectorsIncludingJP1": 10,
+  "allPassiveTwoTerminalConnections": 284,
+  "gatedMotionChannels": 10,
+  "isolatedMotionChannels": 15,
+  "darlingtonMotionChannels": 15,
+  "inputInverters": 17,
+  "optoInputChannels": 17,
+  "safetyTruthCases": 32,
+  "pinPadNumberingErrors": [],
+  "contractErrors": [],
+  "powerCalculations": {
+    "R129_nominal_W": 0.09025,
+    "R129_exampleToleranceCorner_W": 0.10509090909090908,
+    "R149_R150_150mA_W": 0.22499999999999998,
+    "R18_3Vdiff_W": 0.07575757575757576,
+    "R501_minPreload_mA": 5.53290623179965
+  },
+  "notAnAllParameterPass": true,
+  "schematicModified": false,
+  "DRCExecuted": false
+}

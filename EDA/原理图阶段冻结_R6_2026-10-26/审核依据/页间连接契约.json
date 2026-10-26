@@ -1,0 +1,967 @@
+{
+  "contracts": [
+    {
+      "net": "STEP_K_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_K_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_K_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_PHI_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_PHI_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_PHI_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_X_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_X_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "FIELD_GND",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01D_现场电源与派生",
+        "03_CAN与激光RS485",
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护",
+        "04_五轴脉冲输出",
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_X_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "STEP_X_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "EN_PHI_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "DIR_PHI_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "STEP_PHI_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "EN_K_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "DIR_K_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "STEP_K_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "EN_X_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_Y_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_Y_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_Y_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_Z_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_Z_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_Z_ISO",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_Z_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "DIR_Z_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "STEP_Z_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "EN_Y_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "DIR_Y_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "STEP_Y_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "EN_X_DRV",
+      "requiredPages": [
+        "04B_五轴驱动与电机接口",
+        "04C_五轴输出端口保护"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01_电源_1",
+        "02_MCU最小系统",
+        "03_CAN与激光RS485",
+        "04_五轴脉冲输出",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "DGND",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01_电源_1",
+        "02_MCU最小系统",
+        "03_CAN与激光RS485",
+        "04_五轴脉冲输出",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "STEP_K",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_Y",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_Y",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_Y",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_K",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_K",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "STEP_PHI",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_PHI",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_PHI",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_X",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "LIM_ZP",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_ZN",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_KP",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_KN",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_PHIP",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_PHIN",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_XP",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_XN",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_YP",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "LIM_YN",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ESTOP",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ALM_K",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ALM_PHI",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ALM_X",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ALM_Y",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "ALM_Z",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "FAULT_RST",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "STEP_Z",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_Z",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "EN_Z",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "LASER485_TX",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "LASER485_RX",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "LASER485_DE",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "CAN_RX",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "CAN_TX",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "PERMIT_REQ",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统"
+      ]
+    },
+    {
+      "net": "GLOBAL_PERMIT",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "ESTOP_LATCH_MON",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统"
+      ]
+    },
+    {
+      "net": "WDI_FEED",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统"
+      ]
+    },
+    {
+      "net": "STEP_X",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "DIR_X",
+      "requiredPages": [
+        "02_MCU最小系统",
+        "04_五轴脉冲输出"
+      ]
+    },
+    {
+      "net": "MCU_RESET_N",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统"
+      ]
+    },
+    {
+      "net": "RESET_MAN_N",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "02_MCU最小系统"
+      ]
+    },
+    {
+      "net": "24V_FIELD",
+      "requiredPages": [
+        "01D_现场电源与派生",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "12V_AUX",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01D_现场电源与派生"
+      ]
+    },
+    {
+      "net": "5V_FIELD",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01D_现场电源与派生",
+        "04_五轴脉冲输出",
+        "05_限位报警与急停输入"
+      ]
+    },
+    {
+      "net": "15V_LASER",
+      "requiredPages": [
+        "01D_现场电源与派生",
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "24V_ESTOP",
+      "requiredPages": [
+        "01D_现场电源与派生",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "PWR_IN_GND",
+      "requiredPages": [
+        "01A_主电源预稳压",
+        "01C_输入过压保护",
+        "01D_现场电源与派生",
+        "01_电源_1",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "PWR_OVP_SW",
+      "requiredPages": [
+        "01C_输入过压保护",
+        "01D_现场电源与派生"
+      ]
+    },
+    {
+      "net": "24V_LIMIT",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_KP_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_KN_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_PHIP_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_PHIN_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_XP_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_XN_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_YP_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_YN_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_ZP_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LIM_ZN_SIG",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "FIELD_ESTOP_B",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ALM_K_LOOP",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ALM_PHI_LOOP",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ALM_X_LOOP",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ALM_Y_LOOP",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ALM_Z_LOOP",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "FIELD_FAULT_RST_B",
+      "requiredPages": [
+        "05_限位报警与急停输入",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "PWR_IN_PROT",
+      "requiredPages": [
+        "01C_输入过压保护",
+        "01_电源_1"
+      ]
+    },
+    {
+      "net": "PWR_SAFE_IN",
+      "requiredPages": [
+        "01A_主电源预稳压",
+        "01C_输入过压保护"
+      ]
+    },
+    {
+      "net": "PWR_PRE12",
+      "requiredPages": [
+        "01A_主电源预稳压",
+        "01_电源_1"
+      ]
+    },
+    {
+      "net": "5V_DIG",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "01_电源_1",
+        "03_CAN与激光RS485"
+      ]
+    },
+    {
+      "net": "PWR_IN_9_36V",
+      "requiredPages": [
+        "01_电源_1",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_24V_IN",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_0V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_K_24V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_PHI_24V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_X_24V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_Y_24V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "MOTOR_Z_24V",
+      "requiredPages": [
+        "01F_电机24V配电与保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "ISO_GND_CAN",
+      "requiredPages": [
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "CAN_H",
+      "requiredPages": [
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "CAN_L",
+      "requiredPages": [
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LASER_485_P",
+      "requiredPages": [
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "LASER_485_N",
+      "requiredPages": [
+        "03_CAN与激光RS485",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "STEP_K_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_K_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "EN_K_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "STEP_PHI_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_PHI_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "EN_PHI_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "STEP_X_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_X_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "EN_X_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "STEP_Y_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_Y_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "EN_Y_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "STEP_Z_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "DIR_Z_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "EN_Z_MINUS",
+      "requiredPages": [
+        "04C_五轴输出端口保护",
+        "09_外部接口与线束"
+      ]
+    },
+    {
+      "net": "12V_FIELD",
+      "requiredPages": [
+        "01B_复位急停与辅助输出",
+        "09_外部接口与线束"
+      ]
+    }
+  ],
+  "basis": "R6 verified 14-page terminal-merged baseline, not retired R1 topology"
+}

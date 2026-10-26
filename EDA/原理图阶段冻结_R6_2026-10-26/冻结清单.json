@@ -1,0 +1,49 @@
+{
+  "freezeVersion": "R6-F-20261026",
+  "date": "2026-10-26",
+  "stage": "原理图阶段性冻结",
+  "nativeFile": "五轴控制板_原理图阶段冻结_R6_20261026.epro2",
+  "sourceProject": "五轴控制板_R6_电气修正完成_20261023",
+  "openedProject": {
+    "uuid": "8ccd16e7dedb5622c18f22a9416d165162006ce9f98afb7d00189350a52e1fd8",
+    "name": "五轴控制板_R6_原理图阶段冻结_20261026",
+    "sourceFile": "C:/Users/Yangzc/OneDrive/桌面/国产化/output/原理图阶段冻结_R6_2026-10-26/五轴控制板_原理图阶段冻结_R6_20261026.epro2",
+    "sourceBytes": 2269502
+  },
+  "checks": {
+    "passed": true,
+    "pages": 14,
+    "physicalRefs": 458,
+    "pinCount": 1460,
+    "namedNets": 264,
+    "crossPageNets": 134,
+    "pageActiveObjectReadback": "all matched",
+    "pinNetworkReadback": "all matched",
+    "bomGroups": 95,
+    "bomQuantity": 458,
+    "bomSupplierModelReadback": "all matched",
+    "terminalPositions": 110,
+    "terminalNC": 10,
+    "pdfPages": 14,
+    "drc": {
+      "fatal": 0,
+      "error": 0,
+      "warningGroups": 1,
+      "category": "元件属性与供应商编号不匹配",
+      "refs": [
+        "R129",
+        "R154",
+        "U505",
+        "R149",
+        "R150"
+      ],
+      "disposition": "按用户既有确认保留；非电气连接警告"
+    },
+    "deferredToHardwareTest": [
+      "输入电阻启动承受能力",
+      "U505轻载边界",
+      "电机ALM输出额定值"
+    ],
+    "allParameterGuaranteesPassed": false
+  }
+}

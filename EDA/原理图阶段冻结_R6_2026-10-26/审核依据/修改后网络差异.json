@@ -1,0 +1,42 @@
+{
+  "originalPins": 1458,
+  "currentPins": 1460,
+  "originalPinNetNcChanges": [],
+  "newPins": [
+    {
+      "page": "01_电源_1",
+      "ref": "R154",
+      "pin": "2",
+      "name": "2",
+      "point": "@POINT:0a1a58146bef3316:800.0:485.0",
+      "nc": false,
+      "hasWire": true,
+      "component": "82526b69b5574497",
+      "nets": [
+        "DGND"
+      ],
+      "peerPins": 154,
+      "root": "DGND"
+    },
+    {
+      "page": "01_电源_1",
+      "ref": "R154",
+      "pin": "1",
+      "name": "1",
+      "point": "@POINT:0a1a58146bef3316:800.0:525.0",
+      "nc": false,
+      "hasWire": true,
+      "component": "82526b69b5574497",
+      "nets": [
+        "5V_DIG"
+      ],
+      "peerPins": 16,
+      "root": "5V_DIG"
+    }
+  ],
+  "addedPhysicalRefs": [
+    "R154"
+  ],
+  "minLoad_mA_at4p85V": 94.1564744709765,
+  "maxPreloadPowerW_at5p5V": 0.5991285403050108
+}

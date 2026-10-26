@@ -1,0 +1,121 @@
+[
+  {
+    "ref": "R77",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R79",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R81",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R83",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R85",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R87",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R89",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R91",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R93",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R95",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R97",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R109",
+    "value": "3.3kΩ",
+    "model": "RS-06K3301FT",
+    "supplier": "C140029",
+    "samePins": true
+  },
+  {
+    "ref": "R99",
+    "value": "510Ω",
+    "model": "RS-03K5100FT",
+    "supplier": "C183400",
+    "samePins": true
+  },
+  {
+    "ref": "R101",
+    "value": "510Ω",
+    "model": "RS-03K5100FT",
+    "supplier": "C183400",
+    "samePins": true
+  },
+  {
+    "ref": "R103",
+    "value": "510Ω",
+    "model": "RS-03K5100FT",
+    "supplier": "C183400",
+    "samePins": true
+  },
+  {
+    "ref": "R105",
+    "value": "510Ω",
+    "model": "RS-03K5100FT",
+    "supplier": "C183400",
+    "samePins": true
+  },
+  {
+    "ref": "R107",
+    "value": "510Ω",
+    "model": "RS-03K5100FT",
+    "supplier": "C183400",
+    "samePins": true
+  }
+]

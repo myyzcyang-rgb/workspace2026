@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "pages": 14,
+  "physicalRefs": 458,
+  "pinCount": 1460,
+  "namedNets": 264,
+  "crossPageNets": 134,
+  "pageActiveObjectReadback": "all matched",
+  "pinNetworkReadback": "all matched",
+  "bomGroups": 95,
+  "bomQuantity": 458,
+  "bomSupplierModelReadback": "all matched",
+  "terminalPositions": 110,
+  "terminalNC": 10,
+  "pdfPages": 14,
+  "drc": {
+    "fatal": 0,
+    "error": 0,
+    "warningGroups": 1,
+    "category": "元件属性与供应商编号不匹配",
+    "refs": [
+      "R129",
+      "R154",
+      "U505",
+      "R149",
+      "R150"
+    ],
+    "disposition": "按用户既有确认保留；非电气连接警告"
+  },
+  "deferredToHardwareTest": [
+    "输入电阻启动承受能力",
+    "U505轻载边界",
+    "电机ALM输出额定值"
+  ],
+  "allParameterGuaranteesPassed": false
+}

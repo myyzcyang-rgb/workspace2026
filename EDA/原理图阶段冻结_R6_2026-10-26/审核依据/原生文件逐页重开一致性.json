@@ -1,0 +1,86 @@
+[
+  {
+    "page": 1,
+    "title": "00_总图与控制说明",
+    "activeObjectsCompared": 896,
+    "match": true
+  },
+  {
+    "page": 2,
+    "title": "01C_输入过压保护",
+    "activeObjectsCompared": 907,
+    "match": true
+  },
+  {
+    "page": 3,
+    "title": "01A_主电源预稳压",
+    "activeObjectsCompared": 795,
+    "match": true
+  },
+  {
+    "page": 4,
+    "title": "01_电源_1",
+    "activeObjectsCompared": 810,
+    "match": true
+  },
+  {
+    "page": 5,
+    "title": "01D_现场电源与派生",
+    "activeObjectsCompared": 1760,
+    "match": true
+  },
+  {
+    "page": 6,
+    "title": "01B_复位急停与辅助输出",
+    "activeObjectsCompared": 989,
+    "match": true
+  },
+  {
+    "page": 7,
+    "title": "01F_电机24V配电与保护",
+    "activeObjectsCompared": 2053,
+    "match": true
+  },
+  {
+    "page": 8,
+    "title": "02_MCU最小系统",
+    "activeObjectsCompared": 1963,
+    "match": true
+  },
+  {
+    "page": 9,
+    "title": "03_CAN与激光RS485",
+    "activeObjectsCompared": 1787,
+    "match": true
+  },
+  {
+    "page": 10,
+    "title": "04_五轴脉冲输出",
+    "activeObjectsCompared": 2718,
+    "match": true
+  },
+  {
+    "page": 11,
+    "title": "04B_五轴驱动与电机接口",
+    "activeObjectsCompared": 796,
+    "match": true
+  },
+  {
+    "page": 12,
+    "title": "04C_五轴输出端口保护",
+    "activeObjectsCompared": 1259,
+    "match": true
+  },
+  {
+    "page": 13,
+    "title": "05_限位报警与急停输入",
+    "activeObjectsCompared": 4454,
+    "match": true
+  },
+  {
+    "page": 14,
+    "title": "09_外部接口与线束",
+    "activeObjectsCompared": 678,
+    "match": true
+  }
+]

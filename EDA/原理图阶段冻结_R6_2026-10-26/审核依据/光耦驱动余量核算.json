@@ -1,0 +1,14 @@
+{
+  "limitedScope": "normal operating electrical design; derating is engineering assumption, not a manufacturer full-temperature CTR guarantee",
+  "limitMinIF_mA": 6.114611461146117,
+  "buttonMinIF_mA": 5.904590459045906,
+  "alarmMinIF_mA": 5.727043292564551,
+  "alarmMaxIF_mA": 9.110714993067933,
+  "requiredCollectorCurrent_mA": 0.3434343434343434,
+  "CGradeCTR_at5mA_25C_min_percent": 200,
+  "engineeringCTR_after90percentReduction_percent": 20,
+  "requiredCTR_percent": 6.8686868686868685,
+  "estimatedCurrentMarginUnderExplicitDerating": 2.9117647058823533,
+  "externalAlarmCondition": "Alarm switch must sink up to9.12mA, VOL<=0.4V for stated IF lower bound; motor supplied manual does not give numeric ALM maximum current or VOL.",
+  "noFalseGuarantee": "The 5mA/5V/25C CTR entry is not a 3.3V/full-temperature saturation guarantee; typical curves remain typical."
+}
