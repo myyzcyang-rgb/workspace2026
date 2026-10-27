@@ -1,0 +1,32 @@
+{
+  "embeddedFrameSymbol": "711050fd6c58dc5d",
+  "pagesUsingFrame": 14,
+  "modifiedTables": 1,
+  "clearedCells": [
+    {
+      "cell": "e734",
+      "before": "创建日期",
+      "after": ""
+    },
+    {
+      "cell": "e735",
+      "before": "={@Create Date}",
+      "after": ""
+    },
+    {
+      "cell": "e741",
+      "before": "更新日期",
+      "after": ""
+    },
+    {
+      "cell": "e742",
+      "before": "={@Update Date}",
+      "after": ""
+    }
+  ],
+  "bordersAndOtherCellsUnchanged": true,
+  "schematicPageSourcesUnchanged": true,
+  "newLibraryCreated": false,
+  "sourceSha256": "6a240c3ff7303dc806a7006244999fb308a943342d70b1f36634df278579db5d",
+  "outputSha256": "f1b68bd5f83029321833cfe89f07bfd7a56e76a4470ffdd1bf12d53824691149"
+}

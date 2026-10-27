@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "connectorCount": 10,
+  "contactCount": 126,
+  "connectedContacts": 116,
+  "ncContacts": 10,
+  "externalContacts": 110,
+  "overviewMatchedContacts": 100,
+  "overviewLegendRows": 53,
+  "footprints": [
+    {
+      "ref": "J10",
+      "pinCount": 6,
+      "symbolPadNumbersMatch": true,
+      "model": "KH-2.54PH-1X6P-L13.5-WT",
+      "supplier": "C20610215"
+    },
+    {
+      "ref": "J3",
+      "pinCount": 6,
+      "symbolPadNumbersMatch": true,
+      "model": "KH-2.54PH-1X6P-L13.5-WT",
+      "supplier": "C20610215"
+    },
+    {
+      "ref": "J33",
+      "pinCount": 2,
+      "symbolPadNumbersMatch": true,
+      "model": "KH-2.54PH-1X2P-L13.5-WT",
+      "supplier": "C20610211"
+    },
+    {
+      "ref": "JP1",
+      "pinCount": 2,
+      "symbolPadNumbersMatch": true,
+      "model": "KH-2.54PH-1X2P-L13.5-WT",
+      "supplier": "C20610211"
+    },
+    {
+      "ref": "J101",
+      "pinCount": 40,
+      "symbolPadNumbersMatch": true,
+      "model": "HC-PHD-2*20AW",
+      "supplier": "C2845648"
+    },
+    {
+      "ref": "J102",
+      "pinCount": 32,
+      "symbolPadNumbersMatch": true,
+      "model": "XD-PHD-2*16AW",
+      "supplier": "C17700615"
+    },
+    {
+      "ref": "J103",
+      "pinCount": 24,
+      "symbolPadNumbersMatch": true,
+      "model": "XD-PHD-2*12AW",
+      "supplier": "C17700611"
+    },
+    {
+      "ref": "J104",
+      "pinCount": 2,
+      "symbolPadNumbersMatch": true,
+      "model": "KF2EDGRC-5.08-2P",
+      "supplier": "C441236"
+    },
+    {
+      "ref": "J105",
+      "pinCount": 10,
+      "symbolPadNumbersMatch": true,
+      "model": "KF2EDGRC-5.08-10P",
+      "supplier": "C441233"
+    },
+    {
+      "ref": "J106",
+      "pinCount": 2,
+      "symbolPadNumbersMatch": true,
+      "model": "KF2EDGSR-7.62-2P",
+      "supplier": "C577767"
+    }
+  ],
+  "electricalPinsUnchangedSinceFreeze": 1460,
+  "terminalConnectionErrors": [],
+  "correctionsRequired": 0,
+  "drcRun": false,
+  "note": "J33/JP1为RS-485/CAN终端跳帽，不是外接信号端子；两组调试口采用3.3V参考。"
+}

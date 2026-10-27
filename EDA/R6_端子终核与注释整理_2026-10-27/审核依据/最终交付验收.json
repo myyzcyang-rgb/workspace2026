@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "drcFatal": 0,
+  "drcErrors": 0,
+  "drcWarningGroups": 1,
+  "warningType": "元件属性与供应商编号不匹配（既有确认项）",
+  "pagesOpened": 14,
+  "pdfPages": 14,
+  "dateCaptionsAndValuesRemoved": true,
+  "unchangedFrameGeometryAndOtherCells": true,
+  "otherAnnotationsUnchanged": true,
+  "physicalOnlinePinsCompared": 1448,
+  "nativeGraphPinsCompared": 1460,
+  "nonPhysicalFuseSymbolsExcludedFromManufacturingNetlist": [
+    "F510",
+    "F511",
+    "F512",
+    "F513",
+    "F514",
+    "F515"
+  ],
+  "terminalPinsPassed": 126
+}

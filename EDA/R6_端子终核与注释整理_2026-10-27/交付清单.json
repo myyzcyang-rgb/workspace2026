@@ -1,0 +1,118 @@
+{
+  "revision": "R6-注释整理-端子终核-去日期-20261027",
+  "baseFreeze": "R6-F-20261026",
+  "electricalChanges": false,
+  "passed": true,
+  "drcFatal": 0,
+  "drcErrors": 0,
+  "drcWarningGroups": 1,
+  "warningType": "元件属性与供应商编号不匹配（既有确认项）",
+  "pagesOpened": 14,
+  "pdfPages": 14,
+  "dateCaptionsAndValuesRemoved": true,
+  "unchangedFrameGeometryAndOtherCells": true,
+  "otherAnnotationsUnchanged": true,
+  "physicalOnlinePinsCompared": 1448,
+  "nativeGraphPinsCompared": 1460,
+  "nonPhysicalFuseSymbolsExcludedFromManufacturingNetlist": [
+    "F510",
+    "F511",
+    "F512",
+    "F513",
+    "F514",
+    "F515"
+  ],
+  "terminalPinsPassed": 126,
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "file": "五轴控制板_R6_端子终核_20261027.epro2",
+      "bytes": 2267764,
+      "sha256": "924419a26954e30cef2b70f93105053da62994ff40e9b580a142def39e56df29"
+    },
+    {
+      "file": "五轴控制板_R6_端子终核_20261027.pdf",
+      "bytes": 1962963,
+      "sha256": "8e2890da499b40a2445afd779b780fc92bf754d324bc619d95e1772c46fed1f0"
+    },
+    {
+      "file": "全部端子针序表.csv",
+      "bytes": 7040,
+      "sha256": "7534bc4dad07327b25b58175355293aa9e7eeb5de7673bd75ddabc74a60b6be3"
+    },
+    {
+      "file": "审核依据/DRC异常现场原始记录.txt",
+      "bytes": 26253,
+      "sha256": "49695a3cb0a3f1a09ed57279c54ec729197d352eb4921dd8449d025851299b65"
+    },
+    {
+      "file": "审核依据/修复副本打开记录.json",
+      "bytes": 162,
+      "sha256": "d2d2f50f2bfa06c627fe98c89042462585aa78262084bf29c57674dd291b1ae0"
+    },
+    {
+      "file": "审核依据/图框日期清理差异.json",
+      "bytes": 780,
+      "sha256": "8ac471b0db17fefbb2e03a6219e03f4fe7494e5f78854b78051a6a94b9d08d24"
+    },
+    {
+      "file": "审核依据/在线端子引脚.json",
+      "bytes": 6892,
+      "sha256": "3f912535c71c9b74ab3377da7597c5366c288d12cae539faea5ff7aa70afda9b"
+    },
+    {
+      "file": "审核依据/最终DRC摘要.json",
+      "bytes": 27,
+      "sha256": "f15f31ec5909b5970060011f266056cc9739ed191fcf24a6aa5a8830361350ac"
+    },
+    {
+      "file": "审核依据/最终交付验收.json",
+      "bytes": 586,
+      "sha256": "c7ab8a7c502b94076b4ab3e56aa07503f8536ba63f1adc2fd48872875b70f58f"
+    },
+    {
+      "file": "审核依据/最终在线引脚.json",
+      "bytes": 77412,
+      "sha256": "b21c82ad76f508ec5b635c1bfe21c277367b65c3597de2c86fa9460a4d809e67"
+    },
+    {
+      "file": "审核依据/最终工程打开记录.json",
+      "bytes": 134,
+      "sha256": "9e3344c4da5e4d21814a0fd715699cfed43cda6591d7cfb76b67fade644d7d35"
+    },
+    {
+      "file": "审核依据/端子终核结果.json",
+      "bytes": 2131,
+      "sha256": "56fbe95c623c7ef09565a0e61899f862906ad0d1b23f20e4da4f8365d243d78b"
+    },
+    {
+      "file": "审核依据/第13页_去日期.png",
+      "bytes": 1046959,
+      "sha256": "91616565ee5077898a185b4e5cef2bb691f85942150a333d36b38d38cafe225f"
+    },
+    {
+      "file": "审核依据/第13页_标题栏复看.png",
+      "bytes": 63021,
+      "sha256": "6fd1b65827c89fde9f2f7f99a04facde78eda092fbe5ae1dfcbd7c147731b73b"
+    },
+    {
+      "file": "审核依据/网络核对/在线电气指纹基准.json",
+      "bytes": 745181,
+      "sha256": "cbe1502469a4b495658d0c517b3c49443ba9305220c54fbdb52cb496413a59e9"
+    },
+    {
+      "file": "审核依据/网络核对/电气连接复核.json",
+      "bytes": 572632,
+      "sha256": "75fecd612cc9c5ce49d444bc1f5e40545c8db63b730b589038046289c9e71026"
+    },
+    {
+      "file": "端子终核报告.md",
+      "bytes": 4647,
+      "sha256": "4f8c1953ebbef36265f471af531872d45566c6bb4d5a084a72efe38d76464b23"
+    }
+  ]
+}
