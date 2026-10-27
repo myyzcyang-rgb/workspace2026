@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-27",
+  "source": "立创商城商品页实时显示的“库存总量/现货”，不使用嘉立创SMT库存替代",
+  "items": [
+    {
+      "ref": "R157",
+      "supplier": "C25819",
+      "stock": 705800,
+      "url": "https://item.szlcsc.com/26562.html"
+    },
+    {
+      "ref": "D67",
+      "supplier": "C20611933",
+      "stock": 3100,
+      "url": "https://item.szlcsc.com/21968533.html"
+    },
+    {
+      "ref": "Q6",
+      "supplier": "C2145",
+      "stock": 709600,
+      "url": "https://item.szlcsc.com/2502.html"
+    },
+    {
+      "ref": "R155",
+      "supplier": "C25804",
+      "stock": 84700,
+      "url": "https://item.szlcsc.com/26547.html"
+    },
+    {
+      "ref": "R156",
+      "supplier": "C4190",
+      "stock": 3201500,
+      "url": "https://item.szlcsc.com/4597.html"
+    }
+  ],
+  "note": "库存为核对时点记录，后续可能变化。"
+}

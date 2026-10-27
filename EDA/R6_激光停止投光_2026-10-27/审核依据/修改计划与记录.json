@@ -1,0 +1,36 @@
+{
+  "source": "work\\R6_激光停止投光_20261027\\新增器件_待接线.epro2",
+  "output": "work\\R6_激光停止投光_20261027\\激光停止投光_接线校核.epro2",
+  "changedPages": [
+    1,
+    8,
+    9,
+    10,
+    14
+  ],
+  "patchCounts": {
+    "1": 16,
+    "8": 41,
+    "9": 161,
+    "10": 10,
+    "14": 7
+  },
+  "newRefs": [
+    "Q6",
+    "R155",
+    "R156",
+    "R157",
+    "D67"
+  ],
+  "nets": [
+    "LASER_STOP",
+    "LASER_STOP_ISO",
+    "LASER_STOP_BASE",
+    "LASER_STOP_OC"
+  ],
+  "ncRemoved": [
+    "U7.126",
+    "U14.12",
+    "J103.19"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "pages": 14,
+  "changedPages": [
+    1,
+    8,
+    9,
+    10,
+    14
+  ],
+  "components": 463,
+  "pins": 1471,
+  "onlinePcbPins": 1459,
+  "namedNets": 268,
+  "crossPageNets": 137,
+  "newComponents": [
+    {
+      "ref": "R155",
+      "Manufacturer Part": "0603WAF1002T5E",
+      "Supplier Part": "C25804",
+      "Supplier Footprint": "0603",
+      "Value": "10kΩ",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "symbolPadNumbersMatch": true
+    },
+    {
+      "ref": "Q6",
+      "Manufacturer Part": "MMBT5551(RANGE:200-300)",
+      "Supplier Part": "C2145",
+      "Supplier Footprint": "SOT-23",
+      "Value": null,
+      "Manufacturer": "CJ(江苏长电/长晶)",
+      "symbolPadNumbersMatch": true
+    },
+    {
+      "ref": "R156",
+      "Manufacturer Part": "0603WAF2201T5E",
+      "Supplier Part": "C4190",
+      "Supplier Footprint": "0603",
+      "Value": "2.2kΩ",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "symbolPadNumbersMatch": true
+    },
+    {
+      "ref": "R157",
+      "Manufacturer Part": "0603WAF4702T5E",
+      "Supplier Part": "C25819",
+      "Supplier Footprint": "0603",
+      "Value": "47kΩ",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "symbolPadNumbersMatch": true
+    },
+    {
+      "ref": "D67",
+      "Manufacturer Part": "ESD5Z5V0",
+      "Supplier Part": "C20611933",
+      "Supplier Footprint": "SOD-523",
+      "Value": null,
+      "Manufacturer": "HXY MOSFET(华轩阳电子)",
+      "symbolPadNumbersMatch": true
+    }
+  ],
+  "expectedOriginalPinChanges": [
+    {
+      "ref": "U7",
+      "pin": "126",
+      "net": "LASER_STOP"
+    },
+    {
+      "ref": "U14",
+      "pin": "5",
+      "net": "LASER_STOP"
+    },
+    {
+      "ref": "U14",
+      "pin": "12",
+      "net": "LASER_STOP_ISO"
+    },
+    {
+      "ref": "J103",
+      "pin": "19",
+      "net": "LASER_STOP_OC"
+    }
+  ],
+  "unexpectedOriginalPinChanges": 0,
+  "otherOriginalPeerRelationsUnchanged": true,
+  "newNetworkLabelsVisibleAndOnWire": 7,
+  "overviewRelationsVerified": 3,
+  "terminalPositions": 126,
+  "terminalConnected": 117,
+  "terminalNC": 9,
+  "bomGroups": 99,
+  "bomQuantity": 463,
+  "drcFatal": 0,
+  "drcError": 0,
+  "drcWarningGroups": 1,
+  "warningDisposition": "原有供应商属性提示，按既有确认保留",
+  "pdfPages": 14,
+  "frameDatesStillRemoved": true
+}

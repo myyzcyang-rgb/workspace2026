@@ -1,0 +1,226 @@
+{
+  "revision": "R6-LASER-STOP-20261027",
+  "baseCommit": "de56e302ce82510bbd21164655a89d43cc32aa8e",
+  "acceptance": {
+    "passed": true,
+    "pages": 14,
+    "changedPages": [
+      1,
+      8,
+      9,
+      10,
+      14
+    ],
+    "components": 463,
+    "pins": 1471,
+    "onlinePcbPins": 1459,
+    "namedNets": 268,
+    "crossPageNets": 137,
+    "newComponents": [
+      {
+        "ref": "R155",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Supplier Part": "C25804",
+        "Supplier Footprint": "0603",
+        "Value": "10kΩ",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "symbolPadNumbersMatch": true
+      },
+      {
+        "ref": "Q6",
+        "Manufacturer Part": "MMBT5551(RANGE:200-300)",
+        "Supplier Part": "C2145",
+        "Supplier Footprint": "SOT-23",
+        "Value": null,
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "symbolPadNumbersMatch": true
+      },
+      {
+        "ref": "R156",
+        "Manufacturer Part": "0603WAF2201T5E",
+        "Supplier Part": "C4190",
+        "Supplier Footprint": "0603",
+        "Value": "2.2kΩ",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "symbolPadNumbersMatch": true
+      },
+      {
+        "ref": "R157",
+        "Manufacturer Part": "0603WAF4702T5E",
+        "Supplier Part": "C25819",
+        "Supplier Footprint": "0603",
+        "Value": "47kΩ",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "symbolPadNumbersMatch": true
+      },
+      {
+        "ref": "D67",
+        "Manufacturer Part": "ESD5Z5V0",
+        "Supplier Part": "C20611933",
+        "Supplier Footprint": "SOD-523",
+        "Value": null,
+        "Manufacturer": "HXY MOSFET(华轩阳电子)",
+        "symbolPadNumbersMatch": true
+      }
+    ],
+    "expectedOriginalPinChanges": [
+      {
+        "ref": "U7",
+        "pin": "126",
+        "net": "LASER_STOP"
+      },
+      {
+        "ref": "U14",
+        "pin": "5",
+        "net": "LASER_STOP"
+      },
+      {
+        "ref": "U14",
+        "pin": "12",
+        "net": "LASER_STOP_ISO"
+      },
+      {
+        "ref": "J103",
+        "pin": "19",
+        "net": "LASER_STOP_OC"
+      }
+    ],
+    "unexpectedOriginalPinChanges": 0,
+    "otherOriginalPeerRelationsUnchanged": true,
+    "newNetworkLabelsVisibleAndOnWire": 7,
+    "overviewRelationsVerified": 3,
+    "terminalPositions": 126,
+    "terminalConnected": 117,
+    "terminalNC": 9,
+    "bomGroups": 99,
+    "bomQuantity": 463,
+    "drcFatal": 0,
+    "drcError": 0,
+    "drcWarningGroups": 1,
+    "warningDisposition": "原有供应商属性提示，按既有确认保留",
+    "pdfPages": 14,
+    "frameDatesStillRemoved": true
+  },
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "file": "MCU_IO配置变更.csv",
+      "bytes": 256,
+      "sha256": "a418c349ea7837bedf79f508bd17c6d9b6306bc2aa90e25b9ce18d0f59cf243d"
+    },
+    {
+      "file": "五轴控制板_R6_BOM.csv",
+      "bytes": 18804,
+      "sha256": "27ee1d822924526379d949882771eb78b7f0f87541c83d15ff427b2c085c34d8"
+    },
+    {
+      "file": "五轴控制板_R6_BOM.xlsx",
+      "bytes": 15225,
+      "sha256": "a3beabe888c4eceada60e57d6e577f0d668cb1f18a2f3bc84f4f6bc613a9f167"
+    },
+    {
+      "file": "五轴控制板_R6_激光停止投光_20261027.epro2",
+      "bytes": 2279184,
+      "sha256": "e68d3bb52449dca37e2a6e758f05cb02105cbc3b058c0e03d8b341fa582d64b5"
+    },
+    {
+      "file": "五轴控制板_R6_激光停止投光_20261027.pdf",
+      "bytes": 1981234,
+      "sha256": "00f295ae88d50cea875a77c7d5ed7c2626a7d25c6158803407254241d3da13ac"
+    },
+    {
+      "file": "全部端子针序表.csv",
+      "bytes": 6939,
+      "sha256": "270d1028b42226f348dd4fdc3e912dd2168b25bc897efba2f0e331bd7b79c097"
+    },
+    {
+      "file": "审核依据/DRC摘要.json",
+      "bytes": 27,
+      "sha256": "f15f31ec5909b5970060011f266056cc9739ed191fcf24a6aa5a8830361350ac"
+    },
+    {
+      "file": "审核依据/修改前原生备份.epro2",
+      "bytes": 2267862,
+      "sha256": "525cdb8e30a08721d28e0439774d68eaf06178c3e89095f873b4182b1650a0b1"
+    },
+    {
+      "file": "审核依据/修改计划与记录.json",
+      "bytes": 566,
+      "sha256": "d40c961d1ef78a3aa2915d533ecdf6da17301f8bec904ca82d08b1cd3ac3ba8f"
+    },
+    {
+      "file": "审核依据/在线引脚.json",
+      "bytes": 78068,
+      "sha256": "80f050e42a298d0bb9dc29ebb0149be4d2fdeadc459ec802bb6ce0f80e2fa8ec"
+    },
+    {
+      "file": "审核依据/新增器件现货记录.json",
+      "bytes": 893,
+      "sha256": "4c5efbb1c2b18a81a1a16e2fd6492bbf2f5ad9fa8db86cc71509bc971643c516"
+    },
+    {
+      "file": "审核依据/最终工程.json",
+      "bytes": 150,
+      "sha256": "59ba3f43083dd9da82028d507106a50e775625cce9bb0cf97d8caff4828181d1"
+    },
+    {
+      "file": "审核依据/第01页_显示复核.png",
+      "bytes": 1450451,
+      "sha256": "5e43b7a5da4f160d4d42ecb70a7153f987fea80ad99a067ec0f29e64ac10d07e"
+    },
+    {
+      "file": "审核依据/第08页_显示复核.png",
+      "bytes": 727879,
+      "sha256": "e144ad1968f80f989127477430fa40d1aa15f113505ecdaa094294ba9c9d4dfe"
+    },
+    {
+      "file": "审核依据/第09页_显示复核.png",
+      "bytes": 913904,
+      "sha256": "8074bdfa40bb76c40508f4fdaddaab5f74fb8f6338fa3f898cac7931d0d8a428"
+    },
+    {
+      "file": "审核依据/第10页_显示复核.png",
+      "bytes": 648417,
+      "sha256": "1572b3d0798fb422eb02eef4717aaeb8236673a0f4f37f342ddace0e1ffa013c"
+    },
+    {
+      "file": "审核依据/第14页_显示复核.png",
+      "bytes": 649489,
+      "sha256": "7c825bb33bc588b2bb591bb43a90978b2ea5b7ac61e2b781a4e699f694900220"
+    },
+    {
+      "file": "审核依据/网络核对/在线电气指纹基准.json",
+      "bytes": 709616,
+      "sha256": "e7f8abc9cce545e042bdf578d12ea87369b093da94282d0fbb82b283c8629be2"
+    },
+    {
+      "file": "审核依据/网络核对/电气连接复核.json",
+      "bytes": 553865,
+      "sha256": "ab326f4c0d64636f209e98cf0dd5afa28a883ad385e3d268b08ba656ea9cbdb4"
+    },
+    {
+      "file": "审核依据/设计依据索引.json",
+      "bytes": 1550,
+      "sha256": "bd43c2c48cf00b1308566d18aea9229f045c5c5616359032d7222096c36a65a7"
+    },
+    {
+      "file": "审核依据/验收汇总.json",
+      "bytes": 2321,
+      "sha256": "0cd7d6a8f504273d857e73bc10797a2dafd79650072925b6d7460b841dc21754"
+    },
+    {
+      "file": "新增器件清单.csv",
+      "bytes": 324,
+      "sha256": "d03244b34982d33def8e04931646abb7762fb4e532a2c74a76442bb82f48cf97"
+    },
+    {
+      "file": "激光停止投光修改与核对报告.md",
+      "bytes": 4752,
+      "sha256": "b5df1d467f327cad731cfa6cab0b327a899059b3c1328c18d2c16c450066d3c7"
+    }
+  ]
+}

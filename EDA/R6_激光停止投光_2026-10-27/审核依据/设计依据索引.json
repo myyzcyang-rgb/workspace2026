@@ -1,0 +1,40 @@
+{
+  "sensorManual": {
+    "fileName": "HG系列 激光位移传感器-操作说明书-2025.12.25（原文档）_20260611151131.pdf",
+    "sha256": "b6fadcfd829fcd60b6591ba5497cd17e9581f54f89a31e90d8c8e415a260c810",
+    "pages": [
+      {
+        "pdfPage": 6,
+        "printedPage": 4,
+        "basis": "NPN接法：灰色外部输入通过触点短接蓝色0V；棕色电源，黑/白RS-485。"
+      },
+      {
+        "pdfPage": 10,
+        "printedPage": 8,
+        "basis": "触发功能选择停止投光，外部输入导通期间停止投光并保持此前测量值。"
+      },
+      {
+        "pdfPage": 18,
+        "printedPage": 16,
+        "basis": "RS-485投光控制寄存器0x0026为另一路软件控制，原通信通道保留。"
+      }
+    ]
+  },
+  "isolator": {
+    "model": "CMT8260N0",
+    "url": "https://hoperf.com/uploads/CMT826X_Datasheet_EN_V0.5_202601_1768814588.pdf",
+    "basis": "6个正向通道，5脚IND/12脚OUTD；默认低输出；VIH>=2V、VIL<=0.8V；VOH>=VDD-0.3V@IOH=-4mA。"
+  },
+  "transistor": {
+    "model": "MMBT5551(RANGE:200-300)",
+    "supplier": "C2145",
+    "url": "https://atta.szlcsc.com/upload/public/pdf/source/20140321/1457707027001.pdf",
+    "basis": "1=B、2=E、3=C；NPN；按IC=10mA/IB=1mA的低饱和压降规格核对。"
+  },
+  "esd": {
+    "model": "ESD5Z5V0",
+    "supplier": "C20611933",
+    "url": "https://item.szlcsc.com/21968533.html",
+    "basis": "5V反向工作、1µA漏电、14V标称条件钳位；用于NPN模式灰线端口瞬态保护，不作24V电源保护。"
+  }
+}
