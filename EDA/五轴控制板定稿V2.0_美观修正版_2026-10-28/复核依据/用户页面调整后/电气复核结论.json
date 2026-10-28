@@ -1,0 +1,33 @@
+{
+  "pages": 14,
+  "symbolPinsCompared": 1471,
+  "pcbPinsCompared": 1459,
+  "electricalDifferences": [],
+  "parameterDifferences": [],
+  "netAnchorOrVisibilityIssues": [],
+  "changedPages": [
+    {
+      "page": "b7341c89e6436e6d",
+      "changedRecords": 8
+    },
+    {
+      "page": "f569a6e73496a878",
+      "changedRecords": 1
+    },
+    {
+      "page": "6249e757df481edd",
+      "changedRecords": 1
+    },
+    {
+      "page": "4f9f9628e6636f1b",
+      "changedRecords": 2
+    }
+  ],
+  "drc": [
+    {
+      "type": "warn",
+      "count": 1
+    }
+  ],
+  "pulseOutput": "12V共阳开集电极，保持原设计；未实施可调电压方案"
+}

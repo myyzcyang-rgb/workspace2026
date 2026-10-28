@@ -1,0 +1,92 @@
+[
+  {
+    "id": "B01",
+    "page": 1,
+    "location": "总图左上第9页通信框内",
+    "object": "FIELD_GND与LASER_STOP_ISO",
+    "problem": "竖排地网文字与横排停光网络文字直接重叠。",
+    "suggestion": "将停光文字与竖排端口名错开，仍保持在框内；保留对应关系线及端点。",
+    "screenshot": "局部截图/B01_第1页.png",
+    "modified": true
+  },
+  {
+    "id": "B02",
+    "page": 2,
+    "location": "R138右侧、R139～R142左侧",
+    "object": "OVP_COLLECTOR",
+    "problem": "网络文字被右侧电阻组竖向导线穿越，容易误读线与标号的关系。",
+    "suggestion": "将标号放到自身导线的空白段，避开电阻组竖线；保持字号0.08inch。",
+    "screenshot": "局部截图/B02_第2页.png",
+    "modified": true
+  },
+  {
+    "id": "B03",
+    "page": 5,
+    "location": "左下激光15V稳压电路",
+    "object": "U503型号78M15",
+    "problem": "型号文字放在竖直地线上，被导线从中间穿过。",
+    "suggestion": "将型号文字移至稳压器旁或地线两侧的空白处。",
+    "screenshot": "局部截图/B03_第5页.png",
+    "modified": true
+  },
+  {
+    "id": "B04",
+    "page": 5,
+    "location": "右侧5V派生电路、U502左侧",
+    "object": "C504参数10uF/50V",
+    "problem": "电容参数文字被相邻竖直导线穿过。",
+    "suggestion": "调整参数文字原点及横向位置，与竖线保留间距。",
+    "screenshot": "局部截图/B04_第5页.png",
+    "modified": true
+  },
+  {
+    "id": "B05",
+    "page": 5,
+    "location": "上半部U505一次侧地符号附近",
+    "object": "PWR_IN_GND",
+    "problem": "地名文字与邻近竖线交叠。",
+    "suggestion": "将地名放在无遮挡空白处；若需移动符号，后续必须保持原连接不变并核对。",
+    "screenshot": "局部截图/B05_第5页.png",
+    "modified": true
+  },
+  {
+    "id": "B06",
+    "page": 5,
+    "location": "U502右上输出区",
+    "object": "SW_5V",
+    "problem": "SW_5V文字被旁边GND引线竖线穿过；文字位置容易造成视觉误会。",
+    "suggestion": "移到对应SW导线附近的空白处，避开GND竖线。",
+    "screenshot": "局部截图/B06_第5页.png",
+    "modified": true
+  },
+  {
+    "id": "B07",
+    "page": 7,
+    "location": "K轴支路左侧保险夹",
+    "object": "H503名称T508保险夹/支路7.5A",
+    "problem": "名称末端与右侧竖向导线贴压。",
+    "suggestion": "将名称略向左或下移，缩短显示说明也可；不改器件身份和参数。",
+    "screenshot": "局部截图/B07_第7页.png",
+    "modified": true
+  },
+  {
+    "id": "B08",
+    "page": 7,
+    "location": "顶部电机24V输入说明末尾",
+    "object": "F510位号",
+    "problem": "F510位号与长注释末尾重叠，并且离其保险丝符号较远。",
+    "suggestion": "将F510位号移回其符号上方；长注释与位号分别占位。",
+    "screenshot": "局部截图/B08_第7页.png",
+    "modified": true
+  },
+  {
+    "id": "B09",
+    "page": 8,
+    "location": "晶振Y1下方、C35附近",
+    "object": "C35参数20pF C0G",
+    "problem": "参数末尾C0G被右侧竖直导线穿过。",
+    "suggestion": "将参数文字向左或下移，避开晶振支路竖线。",
+    "screenshot": "局部截图/B09_第8页.png",
+    "modified": true
+  }
+]

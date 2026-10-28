@@ -1,0 +1,7040 @@
+{
+  "changes": [
+    {
+      "page": "f569a6e73496a878",
+      "id": "13be8298047d4d8a",
+      "type": "TEXT",
+      "before": {
+        "x": 350,
+        "y": -1282,
+        "rotation": 0,
+        "color": "#00CC00",
+        "fontFamily": "Arial",
+        "fontSize": 8,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "align": "RIGHT_BOTTOM",
+        "value": "LASER_STOP_ISO 停光隔离",
+        "fillColor": "#00CC00",
+        "zIndex": 500,
+        "locked": false
+      },
+      "patch": {
+        "x": 340,
+        "y": 1290,
+        "align": "LEFT_BOTTOM",
+        "rotation": 90
+      }
+    },
+    {
+      "page": "b7341c89e6436e6d",
+      "id": "5d39da7a4679452b",
+      "type": "ATTR",
+      "before": {
+        "x": 550,
+        "y": -810,
+        "rotation": 0,
+        "color": null,
+        "fontSize": 8,
+        "align": "LEFT_BOTTOM",
+        "value": "OVP_COLLECTOR",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "NET",
+        "fillColor": null,
+        "parentId": "83c7a2f80490458e",
+        "zIndex": 851
+      },
+      "patch": {
+        "x": 575,
+        "y": 765,
+        "align": "LEFT_BOTTOM"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "0273f5dafaa6fe39",
+      "type": "ATTR",
+      "before": {
+        "x": 290,
+        "y": -200,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "CENTER_TOP",
+        "value": "78M15",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "816c97b433b21f46",
+        "zIndex": 12
+      },
+      "patch": {
+        "x": 320,
+        "y": 225,
+        "align": "LEFT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "3b738835820854d5",
+      "type": "ATTR",
+      "before": {
+        "x": 1402,
+        "y": -707,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": "LEFT_BOTTOM",
+        "value": "C503",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "e6bad977a3bbd8d8",
+        "zIndex": 9,
+        "locked": false
+      },
+      "patch": {
+        "x": 1375,
+        "y": 707,
+        "align": "RIGHT_BOTTOM"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "8e0fc78a6ae247e5",
+      "type": "ATTR",
+      "before": {
+        "x": 1402,
+        "y": -685,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_TOP",
+        "value": "10uF/50V",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "e6bad977a3bbd8d8",
+        "zIndex": 33
+      },
+      "patch": {
+        "x": 1375,
+        "y": 685,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "b0a28d347a7b3fed",
+      "type": "ATTR",
+      "before": {
+        "x": 1402,
+        "y": -685,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_TOP",
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "e6bad977a3bbd8d8",
+        "zIndex": 28
+      },
+      "patch": {
+        "x": 1375,
+        "y": 685,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "b3f02d3b180a07ff",
+      "type": "ATTR",
+      "before": {
+        "x": 1452,
+        "y": -707,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": "LEFT_BOTTOM",
+        "value": "C504",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "cd1c4de54fb961f7",
+        "zIndex": 9,
+        "locked": false
+      },
+      "patch": {
+        "x": 1425,
+        "y": 707,
+        "align": "RIGHT_BOTTOM"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "5f4faba27e8b4b9d",
+      "type": "ATTR",
+      "before": {
+        "x": 1452,
+        "y": -685,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_TOP",
+        "value": "10uF/50V",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "cd1c4de54fb961f7",
+        "zIndex": 33
+      },
+      "patch": {
+        "x": 1425,
+        "y": 685,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "308c973567a57046",
+      "type": "ATTR",
+      "before": {
+        "x": 1452,
+        "y": -685,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_TOP",
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "cd1c4de54fb961f7",
+        "zIndex": 28
+      },
+      "patch": {
+        "x": 1425,
+        "y": 685,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "8ff452a8c3584965",
+      "type": "ATTR",
+      "before": {
+        "x": 910,
+        "y": -1196,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": "CENTER_TOP",
+        "value": "PWR_IN_GND",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "8c60b515fc5f48e9",
+        "zIndex": 6,
+        "locked": false
+      },
+      "patch": {
+        "x": 950,
+        "y": 1196,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "5093832d8e554918",
+      "type": "ATTR",
+      "before": {
+        "x": 990,
+        "y": -1196,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": "CENTER_TOP",
+        "value": "FIELD_GND",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "6bad1d6017204cf0",
+        "zIndex": 6,
+        "locked": false
+      },
+      "patch": {
+        "x": 1010,
+        "y": 1196,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "e534eebd173a23d9",
+      "id": "0764626e12a14495",
+      "type": "ATTR",
+      "before": {
+        "x": 1640,
+        "y": -755,
+        "rotation": 0,
+        "color": null,
+        "fontSize": 8,
+        "align": "RIGHT_BOTTOM",
+        "value": "SW_5V",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "NET",
+        "fillColor": null,
+        "parentId": "51a19f12ba9a4dc3",
+        "zIndex": 5
+      },
+      "patch": {
+        "x": 1640,
+        "y": 755,
+        "align": "LEFT_BOTTOM"
+      }
+    },
+    {
+      "page": "92fe504d0168d0d9",
+      "id": "e3dee14a929b4dc9",
+      "type": "ATTR",
+      "before": {
+        "x": 150,
+        "y": -1075,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "T508保险夹/支路7.5A",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "fca36b2bccef84ac",
+        "zIndex": 26
+      },
+      "patch": {
+        "x": 190,
+        "y": 1070,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "92fe504d0168d0d9",
+      "id": "3bc50b91c814688a",
+      "type": "ATTR",
+      "before": {
+        "x": 150,
+        "y": -1075,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 7.000000000000001,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Manufacturer Part}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "fca36b2bccef84ac",
+        "zIndex": 26
+      },
+      "patch": {
+        "x": 190,
+        "y": 1070,
+        "align": "RIGHT_TOP"
+      }
+    },
+    {
+      "page": "92fe504d0168d0d9",
+      "id": "4d78c7d820a9c1b9",
+      "type": "ATTR",
+      "before": {
+        "x": 355,
+        "y": -1463,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": "CENTER_BOTTOM",
+        "value": "F510",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "700bce1076f2fa40",
+        "zIndex": 7,
+        "locked": false
+      },
+      "patch": {
+        "x": 355,
+        "y": 1450,
+        "align": "CENTER_BOTTOM"
+      }
+    },
+    {
+      "page": "596dfd8bfa84adff",
+      "id": "c33d2ab7463ac436",
+      "type": "ATTR",
+      "before": {
+        "x": 835,
+        "y": -580,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "align": null,
+        "value": "C35",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "8679d77bfe5dc53b",
+        "zIndex": 2,
+        "locked": false
+      },
+      "patch": {
+        "x": 805,
+        "y": 580,
+        "align": "RIGHT_BOTTOM"
+      }
+    },
+    {
+      "page": "596dfd8bfa84adff",
+      "id": "08d7f7723976485d",
+      "type": "ATTR",
+      "before": {
+        "x": 835,
+        "y": -570,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "20pF C0G",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "8679d77bfe5dc53b",
+        "zIndex": 30
+      },
+      "patch": {
+        "x": 805,
+        "y": 570,
+        "align": "RIGHT_TOP"
+      }
+    }
+  ],
+  "alignment": {
+    "page": "0222f731f6e28fec",
+    "components": [
+      {
+        "id": "f2eef1ec55e61e1c",
+        "x": 1365,
+        "y": 460
+      },
+      {
+        "id": "5b5e1165619177ac",
+        "x": 1310,
+        "y": 420
+      },
+      {
+        "id": "ccee7f24a31dec1a",
+        "x": 1365,
+        "y": 370
+      },
+      {
+        "id": "0d457295cc9dc24e",
+        "x": 1310,
+        "y": 330
+      },
+      {
+        "id": "0581de0f5dc67588",
+        "x": 1365,
+        "y": 280
+      },
+      {
+        "id": "3e04264b49605dab",
+        "x": 1310,
+        "y": 240
+      },
+      {
+        "id": "9bf68c73a35e5938",
+        "x": 1335,
+        "y": 400
+      },
+      {
+        "id": "50b2a5b0c4417c63",
+        "x": 1335,
+        "y": 310
+      },
+      {
+        "id": "08435c09c8220e17",
+        "x": 1350,
+        "y": 220
+      }
+    ],
+    "attrs": [
+      {
+        "id": "a42fe05ec9a93536",
+        "x": 1355,
+        "y": 465,
+        "before": {
+          "x": 1355,
+          "y": -485,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R27",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "f2eef1ec55e61e1c",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "1cb251d5fcdf5f50",
+        "x": 1355,
+        "y": 445,
+        "before": {
+          "x": 1355,
+          "y": -465,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "f2eef1ec55e61e1c",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "3043c344ac3b4f0f",
+        "x": 1355,
+        "y": 445,
+        "before": {
+          "x": 1355,
+          "y": -465,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "33R",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "f2eef1ec55e61e1c",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "9f7e90060470bf9c",
+        "x": 1320,
+        "y": 420,
+        "before": {
+          "x": 1320,
+          "y": -440,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R28",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "5b5e1165619177ac",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "0669d6f07fec3db5",
+        "x": 1320,
+        "y": 410,
+        "before": {
+          "x": 1320,
+          "y": -430,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "5b5e1165619177ac",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "702baaeab39540b6",
+        "x": 1320,
+        "y": 410,
+        "before": {
+          "x": 1320,
+          "y": -430,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "10k",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "5b5e1165619177ac",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "c9853a9099b5f0b8",
+        "x": 1355,
+        "y": 375,
+        "before": {
+          "x": 1355,
+          "y": -395,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R37",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "ccee7f24a31dec1a",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "38510a3fd4e2c87c",
+        "x": 1355,
+        "y": 355,
+        "before": {
+          "x": 1355,
+          "y": -375,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "ccee7f24a31dec1a",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "13edbe7c513b4e30",
+        "x": 1355,
+        "y": 355,
+        "before": {
+          "x": 1355,
+          "y": -375,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "33R",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "ccee7f24a31dec1a",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "e5d702b63df75156",
+        "x": 1320,
+        "y": 330,
+        "before": {
+          "x": 1320,
+          "y": -350,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R38",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "0d457295cc9dc24e",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "9c8337d9b57a4965",
+        "x": 1320,
+        "y": 320,
+        "before": {
+          "x": 1320,
+          "y": -340,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "0d457295cc9dc24e",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "17467c88c4ba45b1",
+        "x": 1320,
+        "y": 320,
+        "before": {
+          "x": 1320,
+          "y": -340,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "10k",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "0d457295cc9dc24e",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "e52eeb376166cbef",
+        "x": 1355,
+        "y": 285,
+        "before": {
+          "x": 1355,
+          "y": -305,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R47",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "0581de0f5dc67588",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "7fe5db9163433f1a",
+        "x": 1355,
+        "y": 265,
+        "before": {
+          "x": 1355,
+          "y": -285,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "0581de0f5dc67588",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "4d51e2f8c53c4081",
+        "x": 1355,
+        "y": 265,
+        "before": {
+          "x": 1355,
+          "y": -285,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "33R",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "0581de0f5dc67588",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "c92f2bb549537a0c",
+        "x": 1320,
+        "y": 240,
+        "before": {
+          "x": 1320,
+          "y": -260,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": false,
+          "italic": false,
+          "underline": false,
+          "strikeout": false,
+          "align": null,
+          "value": "R48",
+          "keyVisible": null,
+          "valueVisible": true,
+          "key": "Designator",
+          "fillColor": null,
+          "parentId": "3e04264b49605dab",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "8818dbca7733f147",
+        "x": 1320,
+        "y": 230,
+        "before": {
+          "x": 1320,
+          "y": -250,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "={Value}",
+          "keyVisible": null,
+          "valueVisible": false,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "3e04264b49605dab",
+          "zIndex": 10
+        }
+      },
+      {
+        "id": "a1cb2f8feac844aa",
+        "x": 1320,
+        "y": 230,
+        "before": {
+          "x": 1320,
+          "y": -250,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": null,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": null,
+          "value": "10k",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Design Display",
+          "fillColor": null,
+          "parentId": "3e04264b49605dab",
+          "zIndex": 30
+        }
+      },
+      {
+        "id": "37f1931d6cff14b8",
+        "x": 1335,
+        "y": 370,
+        "before": {
+          "x": 1335,
+          "y": -390,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": null,
+          "value": "3fb73b803a23b6eb",
+          "keyVisible": null,
+          "valueVisible": null,
+          "key": "Symbol",
+          "fillColor": null,
+          "parentId": "9bf68c73a35e5938",
+          "zIndex": 5,
+          "locked": false
+        }
+      },
+      {
+        "id": "9763e0ffde754f53",
+        "x": 1351,
+        "y": 396,
+        "before": {
+          "x": 1351,
+          "y": -416,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": "LEFT_TOP",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "9bf68c73a35e5938",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "b99651ac5ac45e9d",
+        "x": 1298.9,
+        "y": 381.5,
+        "before": {
+          "x": 1298.9,
+          "y": -401.5,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": false,
+          "key": "Global Net Name",
+          "fillColor": null,
+          "parentId": "9bf68c73a35e5938",
+          "zIndex": 17
+        }
+      },
+      {
+        "id": "308bb9f54667a43c",
+        "x": 1335,
+        "y": 280,
+        "before": {
+          "x": 1335,
+          "y": -300,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": null,
+          "value": "3fb73b803a23b6eb",
+          "keyVisible": null,
+          "valueVisible": null,
+          "key": "Symbol",
+          "fillColor": null,
+          "parentId": "50b2a5b0c4417c63",
+          "zIndex": 5,
+          "locked": false
+        }
+      },
+      {
+        "id": "161d4bc2cb9f869e",
+        "x": 1351,
+        "y": 306,
+        "before": {
+          "x": 1351,
+          "y": -326,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": "LEFT_TOP",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "50b2a5b0c4417c63",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "1a03b9be4691a7e7",
+        "x": 1298.9,
+        "y": 291.5,
+        "before": {
+          "x": 1298.9,
+          "y": -311.5,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": false,
+          "key": "Global Net Name",
+          "fillColor": null,
+          "parentId": "50b2a5b0c4417c63",
+          "zIndex": 17
+        }
+      },
+      {
+        "id": "2ea3e03f0b22d8d6",
+        "x": 1350,
+        "y": 190,
+        "before": {
+          "x": 1350,
+          "y": -210,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": null,
+          "value": "3fb73b803a23b6eb",
+          "keyVisible": null,
+          "valueVisible": null,
+          "key": "Symbol",
+          "fillColor": null,
+          "parentId": "08435c09c8220e17",
+          "zIndex": 5,
+          "locked": false
+        }
+      },
+      {
+        "id": "3bda4ea6a292942b",
+        "x": 1350,
+        "y": 196,
+        "before": {
+          "x": 1350,
+          "y": -216,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "strikeout": false,
+          "align": "CENTER_TOP",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "Name",
+          "fillColor": null,
+          "parentId": "08435c09c8220e17",
+          "zIndex": 6,
+          "locked": false
+        }
+      },
+      {
+        "id": "8b4334418176466c",
+        "x": 1313.9,
+        "y": 201.5,
+        "before": {
+          "x": 1313.9,
+          "y": -221.5,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "DGND",
+          "keyVisible": false,
+          "valueVisible": false,
+          "key": "Global Net Name",
+          "fillColor": null,
+          "parentId": "08435c09c8220e17",
+          "zIndex": 17
+        }
+      }
+    ],
+    "wires": [
+      {
+        "id": "d8fbe51d908864ef",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1500,
+            "startY": -390,
+            "endX": 1385,
+            "endY": -390,
+            "lineGroup": "d8fbe51d908864ef"
+          }
+        ],
+        "label": {
+          "x": 1500,
+          "y": -390,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "RIGHT_BOTTOM",
+          "value": "DIR_Z_BUF",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "d8fbe51d908864ef",
+          "zIndex": 3
+        }
+      },
+      {
+        "id": "550fa1320f8ff99b",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1335,
+            "startY": -420,
+            "endX": 1310,
+            "endY": -420,
+            "lineGroup": "550fa1320f8ff99b"
+          }
+        ],
+        "label": {
+          "x": 1335,
+          "y": -420,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": null,
+          "parentId": "550fa1320f8ff99b",
+          "zIndex": 3
+        }
+      },
+      {
+        "id": "497c34e8d46ff9d3",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1310,
+            "startY": -330,
+            "endX": 1335,
+            "endY": -330,
+            "lineGroup": "497c34e8d46ff9d3"
+          }
+        ],
+        "label": {
+          "x": 1310,
+          "y": -330,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": null,
+          "parentId": "497c34e8d46ff9d3",
+          "zIndex": 3
+        }
+      },
+      {
+        "id": "991751a4342c97eb",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1310,
+            "startY": -300,
+            "endX": 1310,
+            "endY": -280,
+            "lineGroup": "991751a4342c97eb"
+          },
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1345,
+            "startY": -300,
+            "endX": 1310,
+            "endY": -300,
+            "lineGroup": "991751a4342c97eb"
+          }
+        ],
+        "label": {
+          "x": 1310,
+          "y": -300,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "EN_Z",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "991751a4342c97eb",
+          "zIndex": 6
+        }
+      },
+      {
+        "id": "82ef1aba14db95d7",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1500,
+            "startY": -480,
+            "endX": 1385,
+            "endY": -480,
+            "lineGroup": "82ef1aba14db95d7"
+          }
+        ],
+        "label": {
+          "x": 1500,
+          "y": -480,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "RIGHT_BOTTOM",
+          "value": "STEP_Z_BUF",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "82ef1aba14db95d7",
+          "zIndex": 3
+        }
+      },
+      {
+        "id": "750b608129d2a403",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1310,
+            "startY": -480,
+            "endX": 1310,
+            "endY": -460,
+            "lineGroup": "750b608129d2a403"
+          },
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1345,
+            "startY": -480,
+            "endX": 1310,
+            "endY": -480,
+            "lineGroup": "750b608129d2a403"
+          }
+        ],
+        "label": {
+          "x": 1310,
+          "y": -480,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "STEP_Z",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "750b608129d2a403",
+          "zIndex": 6
+        }
+      },
+      {
+        "id": "b899f931be00be77",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1500,
+            "startY": -300,
+            "endX": 1385,
+            "endY": -300,
+            "lineGroup": "b899f931be00be77"
+          }
+        ],
+        "label": {
+          "x": 1500,
+          "y": -300,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "RIGHT_BOTTOM",
+          "value": "EN_Z_BUF",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "b899f931be00be77",
+          "zIndex": 3
+        }
+      },
+      {
+        "id": "e03ba025d489aa95",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1310,
+            "startY": -390,
+            "endX": 1310,
+            "endY": -370,
+            "lineGroup": "e03ba025d489aa95"
+          },
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1345,
+            "startY": -390,
+            "endX": 1310,
+            "endY": -390,
+            "lineGroup": "e03ba025d489aa95"
+          }
+        ],
+        "label": {
+          "x": 1310,
+          "y": -390,
+          "rotation": 0,
+          "color": "#0000FF",
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "DIR_Z",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": "#0000FF",
+          "parentId": "e03ba025d489aa95",
+          "zIndex": 6
+        }
+      },
+      {
+        "id": "e0f2d2773bf410e4",
+        "lines": [
+          {
+            "fillColor": null,
+            "fillStyle": null,
+            "strokeColor": null,
+            "strokeStyle": null,
+            "strokeWidth": null,
+            "startX": 1350,
+            "startY": -240,
+            "endX": 1310,
+            "endY": -240,
+            "lineGroup": "e0f2d2773bf410e4"
+          }
+        ],
+        "label": {
+          "x": 1350,
+          "y": -240,
+          "rotation": 0,
+          "color": null,
+          "fontFamily": null,
+          "fontSize": 8,
+          "fontWeight": null,
+          "italic": null,
+          "underline": null,
+          "align": "LEFT_BOTTOM",
+          "value": "",
+          "keyVisible": false,
+          "valueVisible": true,
+          "key": "NET",
+          "fillColor": null,
+          "parentId": "e0f2d2773bf410e4",
+          "zIndex": 3
+        }
+      }
+    ]
+  },
+  "restoreArray": [
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10624744,
+        "id": "f2eef1ec55e61e1c",
+        "firstTicket": 18022
+      },
+      "d": {
+        "partId": "RS-03K33R0FT.1",
+        "x": 1365,
+        "y": -460,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624745,
+        "id": "91ee157c3f63c21f",
+        "firstTicket": 18023
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "6eaf25d5e96a5d8f",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624747,
+        "id": "9841d551bba4d5f3",
+        "firstTicket": 18024
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "42d374d6adc04285",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493366,
+        "id": "881571609982f1d4",
+        "firstTicket": 18025
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge118",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493367,
+        "id": "9bc5e3e0d8f9ce69",
+        "firstTicket": 18026
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493368,
+        "id": "dbc244353112e833",
+        "firstTicket": 18027
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495926,
+        "id": "a42fe05ec9a93536",
+        "firstTicket": 18028
+      },
+      "d": {
+        "x": 1355,
+        "y": -465,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R27",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624748,
+        "id": "c7675f1d00ccd5b5",
+        "firstTicket": 18029
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624749,
+        "id": "1cb251d5fcdf5f50",
+        "firstTicket": 18030
+      },
+      "d": {
+        "x": 1355,
+        "y": -445,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624750,
+        "id": "fbc7edd081d4584c",
+        "firstTicket": 18031
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624751,
+        "id": "927e05d5847e26d9",
+        "firstTicket": 18032
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624752,
+        "id": "cd73da46ff3000c9",
+        "firstTicket": 18033
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624753,
+        "id": "3b27f0a26fb6b567",
+        "firstTicket": 18041
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624754,
+        "id": "be9079e629a63906",
+        "firstTicket": 18042
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K33R0FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624755,
+        "id": "edc97ffaca7ce1e8",
+        "firstTicket": 18043
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624756,
+        "id": "765a3fdee137ea19",
+        "firstTicket": 18044
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C125766",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624757,
+        "id": "6cea0d906c602deb",
+        "firstTicket": 18045
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 33Ω ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624758,
+        "id": "ba1edce3b7baad15",
+        "firstTicket": 18046
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624759,
+        "id": "ee12c705c4dbf3f8",
+        "firstTicket": 18047
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624760,
+        "id": "1e22132566a36d4e",
+        "firstTicket": 18048
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K33R0FT/137045.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624761,
+        "id": "dac8c76fd05d45ab",
+        "firstTicket": 18049
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624762,
+        "id": "c9e25beb71695265",
+        "firstTicket": 18050
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33Ω",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624763,
+        "id": "c961228622cd023c",
+        "firstTicket": 18051
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624764,
+        "id": "f9d49f60e36f8534",
+        "firstTicket": 18052
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624765,
+        "id": "0c27dda852cccde7",
+        "firstTicket": 18053
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624766,
+        "id": "e61bd3a03c53dc77",
+        "firstTicket": 18054
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624767,
+        "id": "a438bdd2b3b54745",
+        "firstTicket": 18055
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624768,
+        "id": "84adad035faa687d",
+        "firstTicket": 18056
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:33Ω;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10624770,
+        "id": "5b5e1165619177ac",
+        "firstTicket": 18057
+      },
+      "d": {
+        "partId": "RS-03K1002FT.1",
+        "x": 1310,
+        "y": -420,
+        "rotation": 90,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 31
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624771,
+        "id": "5e27a707e5cec4ff",
+        "firstTicket": 18058
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "0be6a2f9fd50e373",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624773,
+        "id": "a826dd233925a409",
+        "firstTicket": 18059
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "07d4938227ad317b",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493395,
+        "id": "add6f4d1e12272c5",
+        "firstTicket": 18060
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge119",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493396,
+        "id": "7d4dbc436580c81a",
+        "firstTicket": 18061
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493397,
+        "id": "f807dd7a0368dbaa",
+        "firstTicket": 18062
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495941,
+        "id": "9f7e90060470bf9c",
+        "firstTicket": 18063
+      },
+      "d": {
+        "x": 1320,
+        "y": -420,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R28",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624774,
+        "id": "1ca7388d3a41b2dd",
+        "firstTicket": 18064
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624775,
+        "id": "0669d6f07fec3db5",
+        "firstTicket": 18065
+      },
+      "d": {
+        "x": 1320,
+        "y": -410,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624776,
+        "id": "1d1e041dac73fb01",
+        "firstTicket": 18066
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624777,
+        "id": "c7d091d0007d1b77",
+        "firstTicket": 18067
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624778,
+        "id": "d564e8447008a08d",
+        "firstTicket": 18068
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624779,
+        "id": "3bbbebc464552972",
+        "firstTicket": 18076
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624780,
+        "id": "c7c79ffed485e73c",
+        "firstTicket": 18077
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K1002FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624781,
+        "id": "68ad78e8063be345",
+        "firstTicket": 18078
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624782,
+        "id": "c10c931f3a0475c6",
+        "firstTicket": 18079
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C115324",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624783,
+        "id": "a33166d9f0f5065c",
+        "firstTicket": 18080
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 10kΩ ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624784,
+        "id": "9188fc10f8d72bf7",
+        "firstTicket": 18081
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624785,
+        "id": "670ff8b99111a473",
+        "firstTicket": 18082
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624786,
+        "id": "0b0370da86cfafa2",
+        "firstTicket": 18083
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K1002FT/116572.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624787,
+        "id": "d548c6fbbc8525ca",
+        "firstTicket": 18084
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624788,
+        "id": "d594e81de2066d40",
+        "firstTicket": 18085
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10kΩ",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624789,
+        "id": "feb7acc0512ad2ef",
+        "firstTicket": 18086
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624790,
+        "id": "515c2dec6876983f",
+        "firstTicket": 18087
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624791,
+        "id": "507d89ec3cea8b44",
+        "firstTicket": 18088
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624792,
+        "id": "5ec14d3e0827da89",
+        "firstTicket": 18089
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624793,
+        "id": "ffd94aa2f7be8a23",
+        "firstTicket": 18090
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624794,
+        "id": "a076a0715ce754c5",
+        "firstTicket": 18091
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625004,
+        "id": "ccee7f24a31dec1a",
+        "firstTicket": 18374
+      },
+      "d": {
+        "partId": "RS-03K33R0FT.1",
+        "x": 1365,
+        "y": -370,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 40
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625005,
+        "id": "89d9564bd8c69955",
+        "firstTicket": 18375
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "6eaf25d5e96a5d8f",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625007,
+        "id": "516d7a6c8310e51e",
+        "firstTicket": 18376
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "42d374d6adc04285",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493656,
+        "id": "97afaad0c9929d4c",
+        "firstTicket": 18377
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge128",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493657,
+        "id": "95501367f9481542",
+        "firstTicket": 18378
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493658,
+        "id": "f59902a2ca1ffdd3",
+        "firstTicket": 18379
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495931,
+        "id": "c9853a9099b5f0b8",
+        "firstTicket": 18380
+      },
+      "d": {
+        "x": 1355,
+        "y": -375,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R37",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625008,
+        "id": "2e7fb692897912b9",
+        "firstTicket": 18381
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625009,
+        "id": "38510a3fd4e2c87c",
+        "firstTicket": 18382
+      },
+      "d": {
+        "x": 1355,
+        "y": -355,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625010,
+        "id": "aaf30eabd87b7fc3",
+        "firstTicket": 18383
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625011,
+        "id": "850de9188221adac",
+        "firstTicket": 18384
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625012,
+        "id": "2f7c1fff6d6866d4",
+        "firstTicket": 18385
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625013,
+        "id": "decf15bb15684da0",
+        "firstTicket": 18393
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625014,
+        "id": "ab4d55eaddc2afbe",
+        "firstTicket": 18394
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K33R0FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625015,
+        "id": "8c2c969e686ad084",
+        "firstTicket": 18395
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625016,
+        "id": "85ab330d376da3ee",
+        "firstTicket": 18396
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C125766",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625017,
+        "id": "6df99578b2cbc01c",
+        "firstTicket": 18397
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 33Ω ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625018,
+        "id": "22ca056195a33aae",
+        "firstTicket": 18398
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625019,
+        "id": "364a284b29c76957",
+        "firstTicket": 18399
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625020,
+        "id": "a2ca990b7bdb122b",
+        "firstTicket": 18400
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K33R0FT/137045.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625021,
+        "id": "818b9b934ac65fe2",
+        "firstTicket": 18401
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625022,
+        "id": "98c201da2d3134d6",
+        "firstTicket": 18402
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33Ω",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625023,
+        "id": "d37491c434028637",
+        "firstTicket": 18403
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625024,
+        "id": "158bace7c3195b8f",
+        "firstTicket": 18404
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625025,
+        "id": "f01ee71b3cba1e14",
+        "firstTicket": 18405
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625026,
+        "id": "84cf7827c17fc4b3",
+        "firstTicket": 18406
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625027,
+        "id": "52a36a93f9003408",
+        "firstTicket": 18407
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625028,
+        "id": "bbec7fbae56bc421",
+        "firstTicket": 18408
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:33Ω;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625030,
+        "id": "0d457295cc9dc24e",
+        "firstTicket": 18409
+      },
+      "d": {
+        "partId": "RS-03K1002FT.1",
+        "x": 1310,
+        "y": -330,
+        "rotation": 90,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 41
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625031,
+        "id": "bd48d0af35549e4e",
+        "firstTicket": 18410
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "0be6a2f9fd50e373",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625033,
+        "id": "da6360f9a9bf8922",
+        "firstTicket": 18411
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "07d4938227ad317b",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493685,
+        "id": "6375c18bbd0644f5",
+        "firstTicket": 18412
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge129",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493686,
+        "id": "3a0e45c97d6409f1",
+        "firstTicket": 18413
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493687,
+        "id": "4ceae5ce2b6ccb82",
+        "firstTicket": 18414
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495946,
+        "id": "e5d702b63df75156",
+        "firstTicket": 18415
+      },
+      "d": {
+        "x": 1320,
+        "y": -330,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R38",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625034,
+        "id": "e54076894fdb7fc8",
+        "firstTicket": 18416
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625035,
+        "id": "9c8337d9b57a4965",
+        "firstTicket": 18417
+      },
+      "d": {
+        "x": 1320,
+        "y": -320,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625036,
+        "id": "ec9731eaffe5be54",
+        "firstTicket": 18418
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625037,
+        "id": "37e531f40588cd03",
+        "firstTicket": 18419
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625038,
+        "id": "f47be5804d5c070e",
+        "firstTicket": 18420
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625039,
+        "id": "e41d17614aa01fd3",
+        "firstTicket": 18428
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625040,
+        "id": "96bd66d8fc3462b0",
+        "firstTicket": 18429
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K1002FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625041,
+        "id": "e31ea0e016076efa",
+        "firstTicket": 18430
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625042,
+        "id": "dc9cbf09ae166e54",
+        "firstTicket": 18431
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C115324",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625043,
+        "id": "df4a5281baccae8f",
+        "firstTicket": 18432
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 10kΩ ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625044,
+        "id": "f46efd0f705fe7d1",
+        "firstTicket": 18433
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625045,
+        "id": "444e4f206e4ded74",
+        "firstTicket": 18434
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625046,
+        "id": "d858aff1ed92ea89",
+        "firstTicket": 18435
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K1002FT/116572.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625047,
+        "id": "bcc58668dc4dc2d2",
+        "firstTicket": 18436
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625048,
+        "id": "7ffabac977ccc98d",
+        "firstTicket": 18437
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10kΩ",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625049,
+        "id": "249fa61f32417f61",
+        "firstTicket": 18438
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625050,
+        "id": "39394b70c50726eb",
+        "firstTicket": 18439
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625051,
+        "id": "4069f5c21fa0d373",
+        "firstTicket": 18440
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625052,
+        "id": "d3db2e1511bbcd6a",
+        "firstTicket": 18441
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625053,
+        "id": "a5040d849051f07d",
+        "firstTicket": 18442
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625054,
+        "id": "9891d40a77de4fea",
+        "firstTicket": 18443
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625264,
+        "id": "0581de0f5dc67588",
+        "firstTicket": 18726
+      },
+      "d": {
+        "partId": "RS-03K33R0FT.1",
+        "x": 1365,
+        "y": -280,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 50
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625265,
+        "id": "add20df248ec588e",
+        "firstTicket": 18727
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "6eaf25d5e96a5d8f",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625267,
+        "id": "e831a373f7e79a5f",
+        "firstTicket": 18728
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "42d374d6adc04285",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493946,
+        "id": "08f206b74df751fb",
+        "firstTicket": 18729
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge138",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493947,
+        "id": "b6d3c4c746e33e01",
+        "firstTicket": 18730
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493948,
+        "id": "8ad1bf9270715d1b",
+        "firstTicket": 18731
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495936,
+        "id": "e52eeb376166cbef",
+        "firstTicket": 18732
+      },
+      "d": {
+        "x": 1355,
+        "y": -285,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R47",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625268,
+        "id": "7fc59ea61d19f947",
+        "firstTicket": 18733
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625269,
+        "id": "7fe5db9163433f1a",
+        "firstTicket": 18734
+      },
+      "d": {
+        "x": 1355,
+        "y": -265,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625270,
+        "id": "4164902badda7996",
+        "firstTicket": 18735
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625271,
+        "id": "48829b70ca02c2b2",
+        "firstTicket": 18736
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625272,
+        "id": "6f814f54958f2d53",
+        "firstTicket": 18737
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625273,
+        "id": "8471876161a29179",
+        "firstTicket": 18745
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625274,
+        "id": "7b35aee43509ccfa",
+        "firstTicket": 18746
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K33R0FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625275,
+        "id": "8b4f441b43fe4d72",
+        "firstTicket": 18747
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625276,
+        "id": "2ced72ce47b9d05a",
+        "firstTicket": 18748
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C125766",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625277,
+        "id": "737defc350fb80a1",
+        "firstTicket": 18749
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 33Ω ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625278,
+        "id": "9341dfe3ac67baff",
+        "firstTicket": 18750
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625279,
+        "id": "7c30b23c9fe472ed",
+        "firstTicket": 18751
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625280,
+        "id": "573c6bbea80f76d2",
+        "firstTicket": 18752
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K33R0FT/137045.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625281,
+        "id": "b5bde78ccd94ad2e",
+        "firstTicket": 18753
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625282,
+        "id": "d4152a9ce17701d1",
+        "firstTicket": 18754
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33Ω",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625283,
+        "id": "c67a06ad8110267f",
+        "firstTicket": 18755
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625284,
+        "id": "105677a1d5c8ec48",
+        "firstTicket": 18756
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625285,
+        "id": "9b9ea3c8f7b6b34f",
+        "firstTicket": 18757
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625286,
+        "id": "df41d4b634447965",
+        "firstTicket": 18758
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625287,
+        "id": "244b395ed35f4741",
+        "firstTicket": 18759
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625288,
+        "id": "f2b5709bfc2564ff",
+        "firstTicket": 18760
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:33Ω;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625290,
+        "id": "3e04264b49605dab",
+        "firstTicket": 18761
+      },
+      "d": {
+        "partId": "RS-03K1002FT.1",
+        "x": 1310,
+        "y": -240,
+        "rotation": 90,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 51
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625291,
+        "id": "a9a3dfe383f05185",
+        "firstTicket": 18762
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "0be6a2f9fd50e373",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625293,
+        "id": "a5b9c95bf87381db",
+        "firstTicket": 18763
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "07d4938227ad317b",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 7
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493975,
+        "id": "8e7cc17704c11448",
+        "firstTicket": 18764
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "gge139",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Unique ID",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": -2
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493976,
+        "id": "b7345343afe6d3b9",
+        "firstTicket": 18765
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Add into BOM",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": -1
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10493977,
+        "id": "26c06368d23d58ab",
+        "firstTicket": 18766
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "yes",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Convert to PCB",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 495951,
+        "id": "c92f2bb549537a0c",
+        "firstTicket": 18767
+      },
+      "d": {
+        "x": 1320,
+        "y": -240,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": false,
+        "italic": false,
+        "underline": false,
+        "strikeout": false,
+        "align": null,
+        "value": "R48",
+        "keyVisible": null,
+        "valueVisible": true,
+        "key": "Designator",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625294,
+        "id": "da05e4a20280a2d9",
+        "firstTicket": 18768
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Footprint",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 9
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625295,
+        "id": "8818dbca7733f147",
+        "firstTicket": 18769
+      },
+      "d": {
+        "x": 1320,
+        "y": -230,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "={Value}",
+        "keyVisible": null,
+        "valueVisible": false,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625296,
+        "id": "4e8139916d0cd78f",
+        "firstTicket": 18770
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Reuse Block",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625297,
+        "id": "1ef21540a44e732b",
+        "firstTicket": 18771
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Group ID",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625298,
+        "id": "7c4a18bf4dadf75c",
+        "firstTicket": 18772
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Channel ID",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625299,
+        "id": "9e9f7a3f0986138f",
+        "firstTicket": 18780
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "FH(风华)",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 14
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625300,
+        "id": "65c0cedccaa718cb",
+        "firstTicket": 18781
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "RS-03K1002FT",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Manufacturer Part",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 15
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625301,
+        "id": "18ac0bfe12e6e557",
+        "firstTicket": 18782
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "LCSC",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 16
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625302,
+        "id": "2bf4778e7c9a485f",
+        "firstTicket": 18783
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "C115324",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Part",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625303,
+        "id": "c22f24d3a60e7b9e",
+        "firstTicket": 18784
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻 10kΩ ±1% 100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "LCSC Part Name",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 18
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625304,
+        "id": "cc231630a10c0bc1",
+        "firstTicket": 18785
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "0603",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Supplier Footprint",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 19
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625305,
+        "id": "8210e88ce1c62db1",
+        "firstTicket": 18786
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "Extended Part",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "JLCPCB Part Class",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 20
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625306,
+        "id": "a1448fae8d6258e9",
+        "firstTicket": 18787
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "https://item.szlcsc.com/datasheet/RS-03K1002FT/116572.html",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Datasheet",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 21
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625307,
+        "id": "bfd34c9c02dbe6ef",
+        "firstTicket": 18788
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "厚膜电阻",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Type",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 22
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625308,
+        "id": "825730a537c7fb2b",
+        "firstTicket": 18789
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10kΩ",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Value",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 23
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625309,
+        "id": "7852e60bdd24f5cc",
+        "firstTicket": 18790
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±1%",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Tolerance",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 24
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625310,
+        "id": "7ea5b8a9aa07c901",
+        "firstTicket": 18791
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "100mW",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Power(Watts)",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 25
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625311,
+        "id": "d87e782e164a0153",
+        "firstTicket": 18792
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "50V",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Voltage-Supply(Max)",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 26
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625312,
+        "id": "438626d9cf790087",
+        "firstTicket": 18793
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "±100ppm/℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Temperature Coefficient",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 27
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625313,
+        "id": "73db331a07318d09",
+        "firstTicket": 18794
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "-55℃~+155℃",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Operating Temperature",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 28
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625314,
+        "id": "e980751cb5047920",
+        "firstTicket": 18795
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 29
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625680,
+        "id": "9bf68c73a35e5938",
+        "firstTicket": 247293
+      },
+      "d": {
+        "partId": "pid8a0e77bacb214e",
+        "x": 1335,
+        "y": -400,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 336
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625681,
+        "id": "37f1931d6cff14b8",
+        "firstTicket": 247294
+      },
+      "d": {
+        "x": 1335,
+        "y": -370,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 10,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": null,
+        "value": "3fb73b803a23b6eb",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625683,
+        "id": "fd8c5a5398f0538c",
+        "firstTicket": 247295
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "77a8c3c6d27006f9",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 8
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494415,
+        "id": "7caaa8f4c612bb3c",
+        "firstTicket": 247296
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "[]",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Relevance",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10478982,
+        "id": "9763e0ffde754f53",
+        "firstTicket": 247297
+      },
+      "d": {
+        "x": 1351,
+        "y": -396,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": "LEFT_TOP",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494416,
+        "id": "b99651ac5ac45e9d",
+        "firstTicket": 247298
+      },
+      "d": {
+        "x": 1298.9,
+        "y": -381.5,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_BOTTOM",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": false,
+        "key": "Global Net Name",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625684,
+        "id": "cb71c60c21dd237d",
+        "firstTicket": 247299
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625685,
+        "id": "0529e96f9ab6f58c",
+        "firstTicket": 247300
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625686,
+        "id": "9b92d7452bf87d41",
+        "firstTicket": 247301
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Title",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625687,
+        "id": "31b87dd3a3e66312",
+        "firstTicket": 247302
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Transform",
+        "fillColor": null,
+        "parentId": "9bf68c73a35e5938",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625720,
+        "id": "50b2a5b0c4417c63",
+        "firstTicket": 247343
+      },
+      "d": {
+        "partId": "pid8a0e77bacb214e",
+        "x": 1335,
+        "y": -310,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 341
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625721,
+        "id": "308bb9f54667a43c",
+        "firstTicket": 247344
+      },
+      "d": {
+        "x": 1335,
+        "y": -280,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 10,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": null,
+        "value": "3fb73b803a23b6eb",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625723,
+        "id": "aa21fb5efbd72174",
+        "firstTicket": 247345
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "77a8c3c6d27006f9",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 8
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494465,
+        "id": "b5bee9fb6bd241ce",
+        "firstTicket": 247346
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "[]",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Relevance",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10479037,
+        "id": "161d4bc2cb9f869e",
+        "firstTicket": 247347
+      },
+      "d": {
+        "x": 1351,
+        "y": -306,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": "LEFT_TOP",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494466,
+        "id": "1a03b9be4691a7e7",
+        "firstTicket": 247348
+      },
+      "d": {
+        "x": 1298.9,
+        "y": -291.5,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_BOTTOM",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": false,
+        "key": "Global Net Name",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625724,
+        "id": "4cce55083c4c8877",
+        "firstTicket": 247349
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625725,
+        "id": "ce9e2f7096c4b7a5",
+        "firstTicket": 247350
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625726,
+        "id": "28f541458ae8d3bc",
+        "firstTicket": 247351
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Title",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625727,
+        "id": "73ce65e52bb0b434",
+        "firstTicket": 247352
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Transform",
+        "fillColor": null,
+        "parentId": "50b2a5b0c4417c63",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "COMPONENT",
+        "ticket": 10625760,
+        "id": "08435c09c8220e17",
+        "firstTicket": 247393
+      },
+      "d": {
+        "partId": "pid8a0e77bacb214e",
+        "x": 1350,
+        "y": -220,
+        "rotation": 0,
+        "isMirror": false,
+        "attrs": {},
+        "zIndex": 346
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625761,
+        "id": "2ea3e03f0b22d8d6",
+        "firstTicket": 247394
+      },
+      "d": {
+        "x": 1350,
+        "y": -190,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 10,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": null,
+        "value": "3fb73b803a23b6eb",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Symbol",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 5,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625763,
+        "id": "d7d791b733ece57a",
+        "firstTicket": 247395
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "77a8c3c6d27006f9",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Device",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 8
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494515,
+        "id": "e2897f9c9f814476",
+        "firstTicket": 247396
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "[]",
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Relevance",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 0
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10479092,
+        "id": "3bda4ea6a292942b",
+        "firstTicket": 247397
+      },
+      "d": {
+        "x": 1350,
+        "y": -196,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "strikeout": false,
+        "align": "CENTER_TOP",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Name",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 6,
+        "locked": false
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10494516,
+        "id": "8b4334418176466c",
+        "firstTicket": 247398
+      },
+      "d": {
+        "x": 1313.9,
+        "y": -201.5,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": 8,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": "LEFT_BOTTOM",
+        "value": "DGND",
+        "keyVisible": false,
+        "valueVisible": false,
+        "key": "Global Net Name",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 17
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625764,
+        "id": "a28be15b63945867",
+        "firstTicket": 247399
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "Description",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 10
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625765,
+        "id": "358ec82ce0ea1add",
+        "firstTicket": 247400
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 11
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625766,
+        "id": "3bda204bc86a3323",
+        "firstTicket": 247401
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Title",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 12
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625767,
+        "id": "13235a85ac2ae528",
+        "firstTicket": 247402
+      },
+      "d": {
+        "x": null,
+        "y": null,
+        "rotation": null,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": null,
+        "keyVisible": null,
+        "valueVisible": null,
+        "key": "3D Model Transform",
+        "fillColor": null,
+        "parentId": "08435c09c8220e17",
+        "zIndex": 13
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624769,
+        "id": "3043c344ac3b4f0f",
+        "firstTicket": 10426595
+      },
+      "d": {
+        "x": 1355,
+        "y": -445,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33R",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "f2eef1ec55e61e1c",
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10624795,
+        "id": "702baaeab39540b6",
+        "firstTicket": 10426624
+      },
+      "d": {
+        "x": 1320,
+        "y": -410,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10k",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "5b5e1165619177ac",
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625029,
+        "id": "13edbe7c513b4e30",
+        "firstTicket": 10426885
+      },
+      "d": {
+        "x": 1355,
+        "y": -355,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33R",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "ccee7f24a31dec1a",
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625055,
+        "id": "17467c88c4ba45b1",
+        "firstTicket": 10426914
+      },
+      "d": {
+        "x": 1320,
+        "y": -320,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10k",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "0d457295cc9dc24e",
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625289,
+        "id": "4d51e2f8c53c4081",
+        "firstTicket": 10427175
+      },
+      "d": {
+        "x": 1355,
+        "y": -265,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "33R",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "0581de0f5dc67588",
+        "zIndex": 30
+      }
+    },
+    {
+      "h": {
+        "type": "ATTR",
+        "ticket": 10625315,
+        "id": "a1cb2f8feac844aa",
+        "firstTicket": 10427204
+      },
+      "d": {
+        "x": 1320,
+        "y": -230,
+        "rotation": 0,
+        "color": null,
+        "fontFamily": null,
+        "fontSize": null,
+        "fontWeight": null,
+        "italic": null,
+        "underline": null,
+        "align": null,
+        "value": "10k",
+        "keyVisible": false,
+        "valueVisible": true,
+        "key": "Design Display",
+        "fillColor": null,
+        "parentId": "3e04264b49605dab",
+        "zIndex": 30
+      }
+    }
+  ]
+}
